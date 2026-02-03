@@ -33,15 +33,15 @@ const Hero = () => {
                 </p>
 
                 <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-                    <button className="w-full sm:w-auto bg-medical-500 hover:bg-medical-600 text-white px-8 py-4 rounded-xl font-semibold text-lg transition-all shadow-xl shadow-medical-500/20 hover:shadow-medical-500/40 flex items-center justify-center gap-2 group">
+                    <a href="#contact" className="w-full sm:w-auto bg-medical-500 hover:bg-medical-600 text-white px-8 py-4 rounded-xl font-semibold text-lg transition-all shadow-xl shadow-medical-500/20 hover:shadow-medical-500/40 flex items-center justify-center gap-2 group cursor-pointer decoration-0">
                         Book a Live Demo
                         <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
-                    </button>
+                    </a>
 
-                    <button className="w-full sm:w-auto bg-white hover:bg-slate-50 text-slate-700 border border-slate-200 px-8 py-4 rounded-xl font-semibold text-lg transition-colors flex items-center justify-center gap-2">
+                    <a href="#case-studies" className="w-full sm:w-auto bg-white hover:bg-slate-50 text-slate-700 border border-slate-200 px-8 py-4 rounded-xl font-semibold text-lg transition-colors flex items-center justify-center gap-2 cursor-pointer decoration-0">
                         View Case Studies
                         <ChevronRight className="w-5 h-5 text-slate-400" />
-                    </button>
+                    </a>
                 </div>
 
                 {/* Trust Indicators */}

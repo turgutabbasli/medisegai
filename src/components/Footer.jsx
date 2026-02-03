@@ -14,6 +14,8 @@ const Footer = () => {
                         </div>
                         <p className="text-sm leading-relaxed mb-6">
                             Next-generation tumor segmentation for the modern radiologist.
+                            <br /><br />
+                            <span className="text-white">turqutabbasli2008@gmail.com</span>
                         </p>
                         <div className="flex space-x-4">
                             {[Twitter, Linkedin, Github].map((Icon, idx) => (
